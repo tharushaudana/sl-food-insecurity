@@ -4,7 +4,7 @@ Predict whether a Sri Lankan household is **moderately or severely food insecure
 location, family, work, housing, assets, debt, recent shocks and welfare received.
 
 - **Live app:** _link to be added after deployment_
-- **Dataset:** _Kaggle / Hugging Face link to be added_ (see [DATA_CARD.md](DATA_CARD.md))
+- **Dataset:** [huggingface.co/datasets/tharushaudana/sl-household-food-insecurity](https://huggingface.co/datasets/tharushaudana/sl-household-food-insecurity) (see [DATA_CARD.md](DATA_CARD.md))
 
 ## Why this matters
 
