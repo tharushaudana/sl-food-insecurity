@@ -35,9 +35,7 @@ st.html(f"""
   .hero {{ display:flex; align-items:center; gap:24px; background:linear-gradient(120deg,#1f7a5c,#2f9b76);
           border-radius:18px; padding:26px 30px; color:white; box-shadow:0 8px 26px rgba(31,122,92,.25); }}
   .hero h1 {{ font-size:2rem; margin:0 0 6px 0; color:white; line-height:1.15; }}
-  .hero p {{ margin:0 0 14px 0; opacity:.92; font-size:1rem; }}
-  .chips span {{ display:inline-block; background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.3);
-                border-radius:999px; padding:4px 12px; margin:0 6px 6px 0; font-size:.85rem; }}
+  .hero p {{ margin:0; opacity:.92; font-size:1rem; }}
   .hero-art {{ flex:0 0 330px; background:#ffffff; border-radius:14px; padding:8px; }}
   .result {{ text-align:center; padding:6px 0 2px 0; }}
   .result .pct {{ font-size:3.2rem; font-weight:700; line-height:1; }}
@@ -59,15 +57,12 @@ st.html(f"""
 
 # ---------------------------------------------------------------- header
 hero_art = base64.b64encode((ROOT / "assets" / "hero.svg").read_bytes()).decode()
-auc = META["test_results"]["LightGBM"]["roc_auc"]
 st.html(f"""
 <div class="hero">
   <div style="flex:1">
     <h1>Household Food Insecurity Risk</h1>
     <p>Estimate how likely a Sri Lankan household is to be <b>moderately or severely food insecure</b>,
        from details a field officer can observe or ask in a few minutes.</p>
-    <div class="chips"><span>🏠 6,808 households</span><span>📍 All 25 districts</span>
-      <span>📊 BRIGHT survey 2024–25</span><span>🤖 LightGBM · ROC-AUC {auc:.2f}</span></div>
   </div>
   <div class="hero-art"><img src="data:image/svg+xml;base64,{hero_art}" style="width:100%;display:block" alt="Village home and rice bowl"></div>
 </div>
