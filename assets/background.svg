@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+  <!-- soft background shapes, kept very light so text stays readable -->
+  <path d="M-50 120 C200 40 380 180 640 110 C860 50 1000 130 1260 70 L1260 -20 L-50 -20 Z" fill="#dcefe3" opacity="0.55"/>
+  <path d="M-50 860 C220 780 430 900 700 830 C930 770 1060 850 1260 800 L1260 940 L-50 940 Z" fill="#dcefe3" opacity="0.6"/>
+  <g fill="#bfe0cc" opacity="0.35">
+    <path d="M1080 260 C1130 210 1190 220 1210 270 C1160 260 1120 280 1080 330 Z"/>
+    <path d="M60 560 C20 500 40 440 90 420 C80 470 100 510 140 560 Z"/>
+    <path d="M1010 640 C1060 610 1110 630 1120 680 C1080 665 1050 675 1010 700 Z"/>
+  </g>
+  <g fill="#f6dfa0" opacity="0.35"><circle cx="160" cy="250" r="6"/><circle cx="1040" cy="480" r="5"/><circle cx="560" cy="760" r="4"/></g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" role="img" aria-label="Village home with a bowl of rice">
+  <!-- sky and sun -->
+  <circle cx="330" cy="62" r="34" fill="#f6c453" opacity="0.9"/>
+  <circle cx="330" cy="62" r="50" fill="#f6c453" opacity="0.18"/>
+  <!-- hills -->
+  <path d="M0 190 C70 140 140 150 210 175 C280 200 340 160 420 150 L420 260 L0 260 Z" fill="#a8d5b9"/>
+  <path d="M0 215 C90 185 170 200 250 215 C320 228 370 205 420 200 L420 260 L0 260 Z" fill="#5fb08a"/>
+  <!-- paddy lines -->
+  <g stroke="#4a9a75" stroke-width="2" stroke-linecap="round" opacity="0.6">
+    <path d="M20 240 l10 -14 M40 244 l10 -14 M60 240 l10 -14 M80 244 l10 -14 M100 240 l10 -14"/>
+  </g>
+  <!-- coconut palm -->
+  <path d="M78 196 C80 160 84 130 92 104" stroke="#8a6a4a" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <g fill="#3d9a6d">
+    <path d="M92 104 C70 96 54 102 44 116 C62 106 78 106 92 108 Z"/>
+    <path d="M92 104 C110 92 128 94 140 106 C122 100 108 102 94 108 Z"/>
+    <path d="M92 104 C86 82 92 70 104 62 C98 78 98 92 96 106 Z"/>
+    <path d="M92 104 C76 84 60 82 50 88 C66 88 80 94 90 108 Z"/>
+  </g>
+  <!-- house -->
+  <rect x="150" y="150" width="78" height="50" rx="3" fill="#fdf6ea"/>
+  <path d="M142 154 L189 120 L236 154 Z" fill="#c8553d"/>
+  <rect x="181" y="170" width="16" height="30" rx="2" fill="#8a6a4a"/>
+  <rect x="160" y="164" width="14" height="12" rx="2" fill="#7fb8d8"/>
+  <rect x="206" y="164" width="14" height="12" rx="2" fill="#7fb8d8"/>
+  <!-- rice bowl -->
+  <ellipse cx="318" cy="182" rx="50" ry="10" fill="#1f7a5c" opacity="0.18"/>
+  <path d="M272 168 C272 205 364 205 364 168 Z" fill="#ffffff" stroke="#1f7a5c" stroke-width="3"/>
+  <path d="M276 168 C285 150 351 150 360 168 Z" fill="#fff8e7"/>
+  <g fill="#f1e2bf"><circle cx="300" cy="160" r="3"/><circle cx="316" cy="156" r="3"/><circle cx="332" cy="159" r="3"/><circle cx="345" cy="163" r="3"/><circle cx="289" cy="165" r="3"/></g>
+  <path d="M288 182 C305 188 332 188 348 182" stroke="#1f7a5c" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- steam -->
+  <g stroke="#9cc3b1" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M300 140 c-6 -8 6 -12 0 -20"/><path d="M318 136 c-6 -8 6 -12 0 -20"/><path d="M336 140 c-6 -8 6 -12 0 -20"/>
+  </g>
+</svg>
