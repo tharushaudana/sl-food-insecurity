@@ -30,19 +30,30 @@ they can observe, so they can prioritise visits.
 
 ## Model and results
 
-All models were tuned with 5-fold grid search on the training set (80%) and evaluated once on a held-out test set
-(20%, 1,362 households).
+**Feature selection:**
+- Of the 40 household features in the dataset, the model uses **26**.
+- `src/select_features.py` measured each feature's permutation importance with 5-fold cross-validation on the
+  training set.
+- The 14 dropped features added nothing. Single assets were already counted in `asset_types_owned`, house type
+  and wall material repeated the other housing inputs, and rare shocks (floods, drought, crop pests) affected few
+  households.
+- Dropping them kept the same accuracy (CV ROC-AUC 0.791 with all 40 vs 0.793 with 26) and made the app form
+  shorter.
+
+**Tuning and evaluation:**
+- All models were tuned with 5-fold grid search on the training set (80%).
+- They were evaluated once on a held-out test set (20%, 1,362 households).
 
 | Model | Role | Best settings | Test ROC-AUC | Accuracy | F1 |
 |---|---|---|---:|---:|---:|
-| Decision Tree | baseline | depth 8, min leaf 50 | 0.763 | 0.719 | 0.494 |
-| Logistic Regression | baseline | C = 0.1 | 0.806 | 0.747 | 0.575 |
-| **LightGBM** | **main model** | 7 leaves, lr 0.02, 600 trees, min child 60 | **0.811** | 0.743 | 0.572 |
+| Decision Tree | baseline | depth 8, min leaf 50 | 0.768 | 0.720 | 0.523 |
+| Logistic Regression | baseline | C = 0.1 | 0.802 | 0.744 | 0.565 |
+| **LightGBM** | **main model** | 7 leaves, lr 0.02, 600 trees, min child 60 | **0.810** | 0.747 | **0.575** |
 
 **Why LightGBM:**
 - It handles mixed categorical and numeric inputs and missing values directly.
 - It captures interactions (for example, estate housing combined with daily-wage work).
-- It has the best ROC-AUC. Its lead over Logistic Regression is small but consistent across folds.
+- It has the best test ROC-AUC and F1. Its lead over Logistic Regression is small but consistent.
 
 **Main drivers** (SHAP): number of asset types owned, job or income loss, food-price shock, district, bedrooms,
 head's education and daily-wage work.
@@ -54,6 +65,7 @@ Charts: `reports/figures/` (ROC curves, model comparison, confusion matrix, feat
 ```
 ├── app.py                     Streamlit app
 ├── src/build_dataset.py       raw BRIGHT survey files → clean dataset
+├── src/select_features.py     which features help? (permutation importance, training data only)
 ├── src/train.py               baselines + LightGBM, tuning, evaluation, saves the model
 ├── data/processed/            the published dataset (CSV)
 ├── models/                    trained model + metrics.json
@@ -77,6 +89,7 @@ To rebuild everything from the raw survey:
 3. Run:
    ```bash
    python src/build_dataset.py
+   python src/select_features.py   # optional: reproduces the feature choice
    python src/train.py
    ```
 

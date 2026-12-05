@@ -34,15 +34,14 @@ FIGURES = ROOT / "reports" / "figures"
 SEED = 42
 
 TARGET = "food_insecure"
-CATEGORICAL = ["district", "sector", "head_gender", "head_education", "house_type", "wall_material",
-               "floor_material", "toilet_type", "drinking_water"]
+# 26 features kept by src/select_features.py (permutation importance on the training set).
+# The 14 dropped candidates added nothing: e.g. single assets already counted in asset_types_owned,
+# house type/wall material (covered by other housing inputs) and rare shocks (floods, drought, crop pests).
+CATEGORICAL = ["district", "sector", "head_education", "floor_material", "toilet_type", "drinking_water"]
 NUMERIC = ["household_size", "children_under_15", "elderly_60_plus", "chronically_ill_members", "head_age",
-           "employed_members", "daily_wage_workers", "salaried_workers", "bedrooms", "has_grid_electricity",
-           "has_fridge", "has_washing_machine", "tv_count", "smartphone_count", "computer_count", "motorbike_count",
-           "three_wheeler_count", "car_van_count", "owns_livestock", "asset_types_owned", "has_debt",
-           "has_informal_loan", "has_bank_account", "shock_food_prices", "shock_job_or_income_loss",
-           "shock_death_or_illness", "shock_floods", "shock_drought", "shock_crop_pests", "number_of_shocks",
-           "receives_aswesuma"]
+           "daily_wage_workers", "bedrooms", "has_fridge", "has_washing_machine", "tv_count", "motorbike_count",
+           "car_van_count", "asset_types_owned", "has_debt", "has_informal_loan", "shock_food_prices",
+           "shock_job_or_income_loss", "shock_death_or_illness", "number_of_shocks", "receives_aswesuma"]
 FEATURES = CATEGORICAL + NUMERIC
 
 

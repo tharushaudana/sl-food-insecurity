@@ -3,10 +3,7 @@
   "features": [
     "district",
     "sector",
-    "head_gender",
     "head_education",
-    "house_type",
-    "wall_material",
     "floor_material",
     "toilet_type",
     "drinking_water",
@@ -15,40 +12,26 @@
     "elderly_60_plus",
     "chronically_ill_members",
     "head_age",
-    "employed_members",
     "daily_wage_workers",
-    "salaried_workers",
     "bedrooms",
-    "has_grid_electricity",
     "has_fridge",
     "has_washing_machine",
     "tv_count",
-    "smartphone_count",
-    "computer_count",
     "motorbike_count",
-    "three_wheeler_count",
     "car_van_count",
-    "owns_livestock",
     "asset_types_owned",
     "has_debt",
     "has_informal_loan",
-    "has_bank_account",
     "shock_food_prices",
     "shock_job_or_income_loss",
     "shock_death_or_illness",
-    "shock_floods",
-    "shock_drought",
-    "shock_crop_pests",
     "number_of_shocks",
     "receives_aswesuma"
   ],
   "categorical": [
     "district",
     "sector",
-    "head_gender",
     "head_education",
-    "house_type",
-    "wall_material",
     "floor_material",
     "toilet_type",
     "drinking_water"
@@ -59,30 +42,19 @@
     "elderly_60_plus",
     "chronically_ill_members",
     "head_age",
-    "employed_members",
     "daily_wage_workers",
-    "salaried_workers",
     "bedrooms",
-    "has_grid_electricity",
     "has_fridge",
     "has_washing_machine",
     "tv_count",
-    "smartphone_count",
-    "computer_count",
     "motorbike_count",
-    "three_wheeler_count",
     "car_van_count",
-    "owns_livestock",
     "asset_types_owned",
     "has_debt",
     "has_informal_loan",
-    "has_bank_account",
     "shock_food_prices",
     "shock_job_or_income_loss",
     "shock_death_or_illness",
-    "shock_floods",
-    "shock_drought",
-    "shock_crop_pests",
     "number_of_shocks",
     "receives_aswesuma"
   ],
@@ -90,25 +62,25 @@
   "test_size": 1362,
   "test_results": {
     "Logistic Regression": {
-      "roc_auc": 0.8061616811304815,
-      "accuracy": 0.7474302496328928,
-      "precision": 0.6734104046242775,
-      "recall": 0.5021551724137931,
-      "f1": 0.5753086419753086
+      "roc_auc": 0.802136932647262,
+      "accuracy": 0.7437591776798825,
+      "precision": 0.6696165191740413,
+      "recall": 0.4892241379310345,
+      "f1": 0.5653798256537983
     },
     "Decision Tree": {
-      "roc_auc": 0.763293429844098,
-      "accuracy": 0.7187958883994127,
-      "precision": 0.6382252559726962,
-      "recall": 0.40301724137931033,
-      "f1": 0.4940554821664465
+      "roc_auc": 0.7681593675600953,
+      "accuracy": 0.7202643171806168,
+      "precision": 0.6238805970149254,
+      "recall": 0.4504310344827586,
+      "f1": 0.523153942428035
     },
     "LightGBM": {
-      "roc_auc": 0.8105368251286383,
-      "accuracy": 0.7430249632892805,
-      "precision": 0.6610169491525424,
-      "recall": 0.5043103448275862,
-      "f1": 0.5721271393643031
+      "roc_auc": 0.8096992358497812,
+      "accuracy": 0.7466960352422908,
+      "precision": 0.6714697406340058,
+      "recall": 0.5021551724137931,
+      "f1": 0.5745992601726264
     }
   },
   "tuning": {
@@ -116,14 +88,14 @@
       "best_params": {
         "model__C": 0.1
       },
-      "cv_roc_auc": 0.7876394720674474
+      "cv_roc_auc": 0.7896169918773757
     },
     "Decision Tree": {
       "best_params": {
         "model__max_depth": 8,
         "model__min_samples_leaf": 50
       },
-      "cv_roc_auc": 0.7486092063393721
+      "cv_roc_auc": 0.7479937812012384
     },
     "LightGBM": {
       "best_params": {
@@ -132,25 +104,25 @@
         "model__n_estimators": 600,
         "model__num_leaves": 7
       },
-      "cv_roc_auc": 0.7912047981557393
+      "cv_roc_auc": 0.7928519276354742
     }
   },
   "top_features": {
-    "asset_types_owned": 0.375,
-    "shock_job_or_income_loss": 0.2444,
-    "shock_food_prices": 0.2162,
-    "district": 0.1873,
-    "bedrooms": 0.1481,
-    "head_education": 0.1454,
-    "number_of_shocks": 0.1329,
-    "daily_wage_workers": 0.1272,
-    "chronically_ill_members": 0.101,
-    "has_washing_machine": 0.0956,
-    "household_size": 0.0923,
-    "has_debt": 0.0815,
-    "head_age": 0.0796,
-    "elderly_60_plus": 0.0765,
-    "receives_aswesuma": 0.0754
+    "asset_types_owned": 0.4044,
+    "shock_job_or_income_loss": 0.2399,
+    "shock_food_prices": 0.2117,
+    "district": 0.1904,
+    "bedrooms": 0.1596,
+    "head_education": 0.1573,
+    "number_of_shocks": 0.1461,
+    "daily_wage_workers": 0.1364,
+    "chronically_ill_members": 0.1025,
+    "has_washing_machine": 0.0966,
+    "elderly_60_plus": 0.0894,
+    "receives_aswesuma": 0.0886,
+    "has_debt": 0.083,
+    "household_size": 0.0754,
+    "head_age": 0.0752
   },
   "category_values": {
     "district": [
@@ -185,10 +157,6 @@
       "Rural",
       "Urban"
     ],
-    "head_gender": [
-      "Female",
-      "Male"
-    ],
     "head_education": [
       "A/L",
       "Below primary",
@@ -197,25 +165,6 @@
       "O/L",
       "Primary",
       "Vocational/Diploma"
-    ],
-    "house_type": [
-      "Attached house/Annex",
-      "Flat/Apartment",
-      "Line room",
-      "Other",
-      "Single house",
-      "Slum/Temporary"
-    ],
-    "wall_material": [
-      "Asbestos/Metal sheet",
-      "Brick",
-      "Cabook",
-      "Cadjan/Palmyrah",
-      "Cement block",
-      "Clay/Mud",
-      "Other",
-      "Stone",
-      "Wood"
     ],
     "floor_material": [
       "Cement",
