@@ -3,7 +3,7 @@
 Predict whether a Sri Lankan household is **moderately or severely food insecure** from simple household details:
 location, family, work, housing, assets, debt, recent shocks and welfare received.
 
-- **Live app:** _link to be added after deployment_
+- **Live app:** [sl-food-insecurity.streamlit.app](https://sl-food-insecurity.streamlit.app/)
 - **Dataset:** [huggingface.co/datasets/tharushaudana/sl-household-food-insecurity](https://huggingface.co/datasets/tharushaudana/sl-household-food-insecurity) (see [DATA_CARD.md](DATA_CARD.md))
 
 ## Why this matters
