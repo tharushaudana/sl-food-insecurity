@@ -6,6 +6,8 @@ location, family, work, housing, assets, debt, recent shocks and welfare receive
 - **Live app:** [sl-food-insecurity.streamlit.app](https://sl-food-insecurity.streamlit.app/)
 - **Dataset:** [huggingface.co/datasets/tharushaudana/sl-household-food-insecurity](https://huggingface.co/datasets/tharushaudana/sl-household-food-insecurity) (see [DATA_CARD.md](DATA_CARD.md))
 
+![App screenshot](reports/figures/app_screenshot.png)
+
 ## Why this matters
 
 After the 2022–23 economic crisis, about **1 in 3 Sri Lankan households** faced moderate or severe food insecurity
